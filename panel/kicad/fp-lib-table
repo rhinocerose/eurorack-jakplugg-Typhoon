@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "typhoon_panel")(type "KiCad")(uri "$(KIPRJMOD)/typhoon_panel.pretty")(options "")(descr ""))
+)
